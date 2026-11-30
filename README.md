@@ -366,6 +366,9 @@ footer {
 
 
 ## OUTPUT
+<img width="959" height="539" alt="Screenshot 2026-11-30 133958" src="https://github.com/user-attachments/assets/784f1b4a-b075-45c8-b097-da681795e2ea" /><img width="944" height="498" alt="Screenshot 2026-11-30 134009" src="https://github.com/user-attachments/assets/98219e0e-5704-4d40-bacd-c22cb766adc7" />
+
+<img width="959" height="539" alt="Screenshot 2026-11-30 134020" src="https://github.com/user-attachments/assets/caaf0208-1b38-44f6-b9c7-b61095d0a43d" />
 
 
 
